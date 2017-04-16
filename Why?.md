@@ -20,7 +20,7 @@ These backwards compatibility snippets can be injected
 prior to your code. In the future they can be removed when you
 feel your respective browser landscape has matured.
 And if a feature we've implemented doesn't work to your liking feel free to
-[submit an issue](https://github.com/snuggs/snuggsi) and we will attempt
+[submit an issue](https://github.com/devpunks/snuggsi/issues) and we will attempt
 a polyfill for you ASAP!
 
 **Using modern DOM & ECMAScript browser specifications have allowed us to decrease
