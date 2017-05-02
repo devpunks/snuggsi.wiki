@@ -8,6 +8,8 @@ ECMAscript module `import`s with backwards compatible custom elements support.
 ```
 
 ### Learn & Follow Discussion
+  - https://twitter.com/addyosmani/status/859296190323597313
+  - https://jakearchibald.com/2017/es-modules-in-browsers
   - https://blog.hospodarets.com/native-ecmascript-modules-new-features
   - https://github.com/whatwg/html/pull/2261
   - https://html.spec.whatwg.org/multipage/scripting.html#attr-script-nomodule
