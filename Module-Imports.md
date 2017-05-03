@@ -1,10 +1,13 @@
 # Module Imports Installation
-ECMAscript module `import`s with backwards compatible custom elements support.
+The [TC39 group process](https://tc39.github.io/process-document) has recently come to an agreement on module imports implementation within the browser platforms. *snuggsi ツ* supports ECMAscript `type=module`
+with backwards compatible custom elements support.
+
+And so should you!
 
 ```html
-<script nomodule    src=//unpkg.com/snuggsi/examples/webcomponents-hi-ce.js></script>
-<script nomodule    src=//unpkg.com/snuggsi/snuggsi.js></script>
+<script src=//unpkg.com/snuggsi/examples/webcomponents-hi-ce.js></script>
 <script type=module src=//unpkg.com/snuggsi/snuggsi.es></script>
+<script nomodule    src=//unpkg.com/snuggsi/snuggsi.js></script>
 ```
 
 ### Learn & Follow Discussion
