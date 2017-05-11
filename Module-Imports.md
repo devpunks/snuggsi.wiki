@@ -11,6 +11,7 @@ And so should you!
 ```
 
 ### Learn & Follow Discussion
+  - https://jakearchibald.com/2017/es-modules-in-browsers
   - https://twitter.com/addyosmani/status/859296190323597313
   - https://jakearchibald.com/2017/es-modules-in-browsers
   - https://blog.hospodarets.com/native-ecmascript-modules-new-features
