@@ -11,6 +11,7 @@ And so should you!
 ```
 
 ### Learn & Follow Discussion
+  - https://medium.com/dev-channel/es6-modules-in-chrome-canary-m60-ba588dfb8ab7
   - https://jakearchibald.com/2017/es-modules-in-browsers
   - https://twitter.com/addyosmani/status/859296190323597313
   - https://jakearchibald.com/2017/es-modules-in-browsers
